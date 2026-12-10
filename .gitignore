@@ -1,4 +1,4 @@
 __pycache__/
 *.pyc
 out/
-.godot/
+**/.godot/
