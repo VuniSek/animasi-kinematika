@@ -1,0 +1,4 @@
+res://scenes/Main.tscn
+res://scripts/arm_kinematics.gd
+res://scripts/foot_slide_demo.gd
+res://scenes/ujung_jari.gd

@@ -1,0 +1,15 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1796904244
+::res://data/::-2785708037
+camera_path.json::JSON::-1::1790618430::0::1::::<><><>0<>0<><>::
+::res://scenes/::1796901958
+Main.tscn::PackedScene::3171522165948161314::1796901958::0::1::::<><><>0<>0<><>::uid://kukaecpdtio::::res://scripts/arm_kinematics.gd<>uid://cr8crxq4m62o3::::res://scripts/spline_camera.gd<>uid://dh5pk2td353t::::res://scripts/foot_slide_demo.gd<>uid://d0v7p81uei7mj::::res://scripts/temple_blockout.gd<>uid://chxyp04r0evm7::::res://scripts/gimbal_lock_demo.gd<>uid://difuse70d1j6a::::res://scenes/ujung_jari.gd
+ujung_jari.gd::GDScript::7732341433767548386::1796901774::0::1::::<>Node3D<><>0<>0<><>::
+::res://scripts/::1796901037
+arm_kinematics.gd::GDScript::21875981625249714::1796879156::0::1::::<>Node3D<><>0<>1<><>::
+foot_slide_demo.gd::GDScript::226866039695721843::1796879683::0::1::::<>Node3D<><>0<>1<><>::
+gimbal_lock_demo.gd::GDScript::5313129314619846428::1790618366::0::1::::<>Node3D<><>0<>1<><>::
+my_euler_test.gd::GDScript::1939811686168953416::1796880096::0::1::::<>SceneTree<><>0<>0<><>::
+my_interp_test.gd::GDScript::225607150845037635::1796880369::0::1::::<>SceneTree<><>0<>0<><>::
+spline_camera.gd::GDScript::6034329201687478844::1790618386::0::1::::<>Path3D<><>0<>1<><>::
+temple_blockout.gd::GDScript::8959306579892343585::1790618360::0::1::::<>Node3D<><>0<>1<><>::
